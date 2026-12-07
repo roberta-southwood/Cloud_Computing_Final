@@ -5,7 +5,7 @@ Can a frozen time series foundation model (TSFM) tell a storm from a faulty sens
 Initial findings from data cleaning and EDA: 
 - Loads data and filters to PORTLAND 1SW, NY station (USC00306747)
 - Finds 5 nearest neighbors 
-- Three nearest neighbors have good percent overlap on records, USC00304207 (92%), USC00368026 (90%), and USC00369042 (92%)
+- Three nearest neighbors have good percent overlap on records (with target station), USC00304207 (92%), USC00368026 (90%), and USC00369042 (92%)
 
 TO DO: 
 
