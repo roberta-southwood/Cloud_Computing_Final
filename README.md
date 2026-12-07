@@ -2,6 +2,11 @@
 
 Can a frozen time series foundation model (TSFM) tell a storm from a faulty sensor, when it can also see the neighboring gauges? 
 
+Initial findings from data cleaning and EDA: 
+- Loads data and filters to PORTLAND 1SW, NY station (USC00306747)
+- Finds 5 nearest neighbors 
+- Three nearest neighbors have good percent overlap on records, USC00304207 (92%), USC00368026 (90%), and USC00369042 (92%)
+
 TO DO: 
 
 1. Create labels: what is a real storm (at all four stations) vs insert a sensor anomaly (or multiple) in the main station 
@@ -36,12 +41,6 @@ Method:
 Meetings: 
 - Wednesday at 4pm
 - Friday after class  
-
-Initial findings from data cleaning and EDA: 
-- Loads data and filters to PORTLAND 1SW, NY station (USC00306747)
-- Finds 5 nearest neighbors 
-- Three nearest neighbors have good percent overlap on records, USC00304207 (92%), USC00368026 (90%), and USC00369042 (92%)
-
 
 Instructions: 
 
