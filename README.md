@@ -2,7 +2,29 @@
 
 Can a frozen time series foundation model (TSFM) tell a storm from a faulty sensor, when it can also see the neighboring gauges? 
 
-To do: labels, build the environment, begin test 
+TO DO: 
+
+1. Create labels: what is a real storm (at all four stations) vs insert a sensor anomaly (or multiple) in the main station 
+2. Get baseline: 
+- Rolling mean and standard deviation
+- Isolation Forest
+- Neighbor-based anomaly detection
+3. Train each model using only the target station's historical rainfall (until 2025) 
+4. Test each model (2025-2026)
+5. Compare 
+- Calculate two surprise scores (idea from the brief)
+   -  S_alone: prediction error using only the target station's history.
+   - S_context: prediction error using the target station's history and contemporaneous neighboring station observations.
+- Precision
+- Recall
+- AUROC
+- False positive rate
+6. Analyze and visualize results
+- Compare all four foundation models against the baselines.
+- Examine cases where the target station disagrees with its neighbors.
+- Determine which models benefit most from neighboring-station context.
+- Create comparison tables and visualizations.
+
 
 Data: COOP https://www.ncei.noaa.gov/pub/data/hpd/auto/v2/beta/15min/
 - 15 minute records 
