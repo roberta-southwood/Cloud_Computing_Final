@@ -23,9 +23,12 @@ Initial findings from data cleaning and EDA:
 
 Instructions: 
 
-1. Run in terminal : 
+1. Run in terminal :
+   
 conda env create -f environment.yml
+
 conda activate rainfall-foundation
+
 python -m ipykernel install --user \
     --name rainfall-foundation \
     --display-name "Python (rainfall-foundation)"
