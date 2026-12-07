@@ -19,3 +19,14 @@ Initial findings from data cleaning and EDA:
 - Loads data and filters to PORTLAND 1SW, NY station (USC00306747)
 - Finds 5 nearest neighbors 
 - Three nearest neighbors have good percent overlap on records, USC00304207 (92%), USC00368026 (90%), and USC00369042 (92%)
+
+
+Instructions: 
+
+1. Run in terminal : 
+conda env create -f environment.yml
+conda activate rainfall-foundation
+python -m ipykernel install --user \
+    --name rainfall-foundation \
+    --display-name "Python (rainfall-foundation)"
+
