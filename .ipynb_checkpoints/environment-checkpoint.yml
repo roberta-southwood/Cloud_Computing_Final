@@ -1,0 +1,36 @@
+name: rainfall-foundation
+channels:
+  - conda-forge
+
+dependencies:
+  - python=3.10
+  - openjdk=17
+  - pip
+  - git
+  - ipykernel
+  - jupyterlab
+
+  - pip:
+      # Spark and data processing
+      - "pyspark>=4.2"
+      - pandas
+      - numpy
+      - scipy
+      - scikit-learn
+      - pyarrow
+
+      # Visualization and utilities
+      - matplotlib
+      - seaborn
+      - tqdm
+
+      # Shared model dependencies
+      - torch
+      - huggingface_hub
+      - safetensors
+
+      # Time-series foundation models
+      - "timesfm[torch]"
+      - "chronos-forecasting>=2.0"
+      - "tirex-ts>=1.4.0"
+      - "git+https://github.com/thu-sail-lab/Time-RCD.git"
