@@ -36,9 +36,29 @@ Meg_01_Data_Preparation_Ground_Truth
 
 Project_Work
 - runs TimesFM and Chronos-2 models, saves results
-- performs analysis 
+- performs analysis
 
 Meg_Models_Project_Work
 - runs TiRex and Time-RCD
 - performs analysis 
 
+**References**
+
+Auer, A., Podest, P., Klotz, D., Böck, S., Klambauer, G., & Hochreiter, S. (2025). TiRex: Zero-shot forecasting across long and short horizons with enhanced in-context learning. NeurIPS 2025. https://arxiv.org/abs/2505.23719
+
+Ansari, A. F., et al. (2025). Chronos-2: From univariate to universal forecasting. arXiv. https://arxiv.org/abs/2510.15821
+Google Research. (2024). TimesFM: A decoder-only foundation model for time-series forecasting [Software]. GitHub. https://github.com/google-research/timesfm
+
+Lan, T., Le, H. D., Li, J., He, W., Wang, M., Liu, C., & Zhang, C. (2025). Towards foundation models for zero-shot time series anomaly detection: Leveraging synthetic data and relative context discrepancy. arXiv. https://arxiv.org/abs/2509.21190
+
+National Centers for Environmental Information. (n.d.). Cooperative Observer Network (COOP). National Oceanic and Atmospheric Administration. https://www.ncei.noaa.gov/products/land-based-station/cooperative-observer-network
+
+**Software repositories**
+
+Google Research. TimesFM [Computer software]. GitHub. https://github.com/google-research/timesfm
+
+Amazon. Chronos-2 [Computer software]. Hugging Face. https://huggingface.co/amazon/chronos-2
+
+NX-AI. TiRex [Computer software]. https://nx-ai.github.io/tirex/
+
+THU SAIL Lab. Time-RCD [Computer software]. GitHub. https://github.com/thu-sail-lab/Time-RCD/
