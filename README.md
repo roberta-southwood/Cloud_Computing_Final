@@ -24,6 +24,8 @@ python -m ipykernel install --user \
 
 **File Descriptions**
 
+Note: Since the models have already been run, the code to run them is commented out, the notebook loads the parquet file containing the forecast data instead. To rerun the models, uncomment the model run. 
+
 Data_Cleaning_and_EDA
 - Loads data and filters to PORTLAND 1SW, NY station (USC00306747)
 - Finds 5 nearest neighbors 
