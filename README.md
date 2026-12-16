@@ -11,7 +11,7 @@ Methods:
 
 **Instructions:**
 
-Run in terminal :
+Run in terminal:
    
    conda env create -f environment.yml
    
@@ -21,6 +21,7 @@ Run in terminal :
        --name rainfall-foundation \
        --display-name "Python (rainfall-foundation)"
 
+   jupyter lab
 
 **File Descriptions**
 
