@@ -11,15 +11,15 @@ Methods:
 
 **Instructions:**
 
-1. Run in terminal :
+Run in terminal :
    
-conda env create -f environment.yml
-
-conda activate rainfall-foundation
-
-python -m ipykernel install --user \
-    --name rainfall-foundation \
-    --display-name "Python (rainfall-foundation)"
+   conda env create -f environment.yml
+   
+   conda activate rainfall-foundation
+   
+   python -m ipykernel install --user \
+       --name rainfall-foundation \
+       --display-name "Python (rainfall-foundation)"
 
 
 **File Descriptions**
